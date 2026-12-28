@@ -1,0 +1,140 @@
+{
+  "frames_dir": "D:\\WXQ77\\Blender_Winter_Ink\\v3_swarm\\frames_v4",
+  "video": "D:\\WXQ77\\Blender_Winter_Ink\\output\\winter_v4_inkwash_1080p.mp4",
+  "report_path": "D:\\WXQ77\\Blender_Winter_Ink\\v3_swarm\\verify_report_v4.json",
+  "errors": [],
+  "frames_found": 450,
+  "missing": [],
+  "bad_size": [],
+  "transitions_checked": 449,
+  "zero_diff_transitions": [],
+  "tiny_diff_transitions_lt_0.05": [],
+  "diff_min": 2.8783,
+  "diff_mean": 17.9314,
+  "diff_max": 75.6032,
+  "intra_shot_diff_min": 2.8783,
+  "intra_shot_diff_mean": 17.8649,
+  "intra_shot_diff_max": 75.6032,
+  "hard_cut_transitions": [
+    [
+      "F31->32",
+      22.269
+    ],
+    [
+      "F62->63",
+      20.165
+    ],
+    [
+      "F94->95",
+      21.92
+    ],
+    [
+      "F126->127",
+      36.27
+    ],
+    [
+      "F151->152",
+      22.958
+    ],
+    [
+      "F183->184",
+      21.924
+    ],
+    [
+      "F214->215",
+      23.817
+    ],
+    [
+      "F278->279",
+      15.273
+    ],
+    [
+      "F348->349",
+      6.034
+    ]
+  ],
+  "lowest5": [
+    [
+      449,
+      2.8783
+    ],
+    [
+      445,
+      2.931
+    ],
+    [
+      444,
+      2.9699
+    ],
+    [
+      448,
+      2.9704
+    ],
+    [
+      447,
+      2.9831
+    ]
+  ],
+  "highest5_overall": [
+    [
+      128,
+      44.919
+    ],
+    [
+      96,
+      47.197
+    ],
+    [
+      97,
+      49.934
+    ],
+    [
+      43,
+      62.479
+    ],
+    [
+      44,
+      75.603
+    ]
+  ],
+  "highest5_intra_shot": [
+    [
+      128,
+      44.919
+    ],
+    [
+      96,
+      47.197
+    ],
+    [
+      97,
+      49.934
+    ],
+    [
+      43,
+      62.479
+    ],
+    [
+      44,
+      75.603
+    ]
+  ],
+  "darkest_frame": 450,
+  "darkest_frame_mean": 0.1859,
+  "brightest_frame": 44,
+  "brightest_frame_mean": 0.9761,
+  "max_white_clip_frame": 40,
+  "max_white_clip_ratio": 0.000614,
+  "video_mb": 26.67,
+  "movie_frames": 450,
+  "movie_res": [
+    1920,
+    1080
+  ],
+  "movie_fps": 30.0,
+  "sound_frames": 451,
+  "sound_channels": "STEREO",
+  "sound_samplerate": 48000,
+  "elapsed_s": 33.0,
+  "PASS": true
+}

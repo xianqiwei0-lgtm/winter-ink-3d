@@ -1,0 +1,25 @@
+# Uncompressed 1080p PNG frame sequences (~5.4 GB) — regenerate via scripts
+v3_swarm/frames/
+v3_swarm/frames_v4/
+
+# Blender automatic backup files
+*.blend1
+*.blend2
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Render logs
+v3_swarm/chunks/*.log
+v3_swarm/chunks/*.err.log
+*.log
+
+# Exceeds GitHub's 100 MB single-file limit (139.64 MB) — upload to GitHub Releases instead
+output/winter_swarm_masterpiece_1080p.mp4
+
+# OS temp files
+.DS_Store
+Thumbs.db
+desktop.ini

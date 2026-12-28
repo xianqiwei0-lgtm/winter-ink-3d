@@ -1,0 +1,72 @@
+{
+  "frames_dir": "D:\\WXQ77\\Blender_Winter_Ink\\v3_swarm\\frames",
+  "video": "D:\\WXQ77\\Blender_Winter_Ink\\output\\winter_swarm_masterpiece_1080p.mp4",
+  "errors": [],
+  "frames_found": 450,
+  "missing": [],
+  "bad_size": [],
+  "transitions_checked": 449,
+  "zero_diff_transitions": [],
+  "tiny_diff_transitions_lt_0.05": [],
+  "diff_min": 5.189459435641766,
+  "diff_mean": 25.158343163561614,
+  "diff_max": 70.73835700750351,
+  "lowest5": [
+    [
+      346,
+      5.1895
+    ],
+    [
+      349,
+      5.5803
+    ],
+    [
+      341,
+      6.4194
+    ],
+    [
+      351,
+      6.4468
+    ],
+    [
+      342,
+      6.4524
+    ]
+  ],
+  "highest5": [
+    [
+      34,
+      52.57
+    ],
+    [
+      216,
+      55.502
+    ],
+    [
+      129,
+      62.545
+    ],
+    [
+      4,
+      69.385
+    ],
+    [
+      3,
+      70.738
+    ]
+  ],
+  "darkest_frame_mean": 0.15108834207057953,
+  "brightest_frame_mean": 0.8756428956985474,
+  "video_mb": 139.64,
+  "movie_frames": 450,
+  "movie_res": [
+    1920,
+    1080
+  ],
+  "movie_fps": 30.0,
+  "sound_frames": 451,
+  "sound_channels": "STEREO",
+  "sound_samplerate": 48000,
+  "elapsed_s": 18.8,
+  "PASS": true
+}
